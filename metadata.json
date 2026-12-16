@@ -1,0 +1,6 @@
+{
+  "name": "OSBD AI Agent",
+  "description": "Private AI developer and productivity workspace for OSBD Digital Agency powered by Google Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

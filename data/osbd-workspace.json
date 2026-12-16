@@ -1,0 +1,1025 @@
+{
+  "adminClaimed": false,
+  "users": [
+    {
+      "id": "user-osbd-admin",
+      "name": "OSBD Team",
+      "email": "admin@osbd.agency",
+      "role": "Super Admin",
+      "title": "Lead AI Architect",
+      "avatarUrl": "/src/assets/images/avatar_osbd_admin_1797358698345.jpg",
+      "active": true,
+      "createdAt": "2026-12-15T18:45:55.285Z",
+      "lastActiveAt": "2026-12-16T16:42:32.824Z"
+    },
+    {
+      "id": "user-osbd-eng",
+      "name": "Nadia Rahman",
+      "email": "nadia@osbd.agency",
+      "role": "Admin",
+      "title": "Principal Full-Stack Engineer",
+      "active": true,
+      "createdAt": "2026-12-15T18:45:55.285Z",
+      "lastActiveAt": "2026-12-15T18:45:55.285Z"
+    },
+    {
+      "id": "user-osbd-design",
+      "name": "Tariq Hasan",
+      "email": "tariq@osbd.agency",
+      "role": "Team Member",
+      "title": "Product Designer & Strategist",
+      "active": true,
+      "createdAt": "2026-12-15T18:45:55.285Z",
+      "lastActiveAt": "2026-12-16T16:42:37.629Z"
+    }
+  ],
+  "invites": [],
+  "providers": [
+    {
+      "id": "google-gemini",
+      "name": "Google Gemini (Free Tier)",
+      "vendor": "Google AI",
+      "active": true,
+      "defaultTextModel": "gemini-3.5-flash-lite",
+      "defaultImageModel": "gemini-3.1-flash-lite-image",
+      "defaultVideoModel": "gemini-omni-1.2-flash",
+      "monthlyTokenBudget": 615000,
+      "monthlyUsdBudget": 0,
+      "rateLimitPerMinute": 30,
+      "billingTier": "free",
+      "dailyRequestLimit": 200
+    }
+  ],
+  "models": [
+    {
+      "id": "gemini-4-hydrogen",
+      "providerId": "google-gemini",
+      "displayName": "Gemini 4 Flash",
+      "shortLabel": "Gemini 4 Flash",
+      "description": "Verified free-tier eligible model for AI Chat, Coding Studio, grounded Research, and Image Analysis.",
+      "modality": "text",
+      "tier": "free",
+      "verifiedFree": true,
+      "enabled": true,
+      "supportsStreaming": true,
+      "supportsSearch": true,
+      "supportsThinking": true,
+      "inputCostPer1M": 0,
+      "outputCostPer1M": 0
+    },
+    {
+      "id": "gemini-3.5-flash-lite",
+      "providerId": "google-gemini",
+      "displayName": "Gemini 3.5 Flash Lite (Fast)",
+      "shortLabel": "Flash Lite (Fast)",
+      "description": "Ultra-fast free-tier model (~1s response) for AI Chat, coding drafts, and quick Q&A.",
+      "modality": "text",
+      "tier": "free",
+      "verifiedFree": true,
+      "enabled": true,
+      "supportsStreaming": true,
+      "supportsSearch": true,
+      "supportsThinking": false,
+      "inputCostPer1M": 0,
+      "outputCostPer1M": 0
+    },
+    {
+      "id": "gemini-4-neon",
+      "providerId": "google-gemini",
+      "displayName": "Gemini 4 Pro",
+      "shortLabel": "Gemini 4 Pro",
+      "description": "Advanced reasoning model (Paid API tier — strictly disabled and blocked in FREE_ONLY mode).",
+      "modality": "text",
+      "tier": "paid",
+      "verifiedFree": false,
+      "enabled": false,
+      "supportsStreaming": true,
+      "supportsSearch": true,
+      "supportsThinking": true,
+      "inputCostPer1M": 1.25,
+      "outputCostPer1M": 5
+    },
+    {
+      "id": "gemini-4-carbon",
+      "providerId": "google-gemini",
+      "displayName": "Gemini 4 Carbon",
+      "shortLabel": "Gemini 4 Carbon",
+      "description": "Deep architecture & security model (Paid API tier — strictly disabled and blocked in FREE_ONLY mode).",
+      "modality": "text",
+      "tier": "paid",
+      "verifiedFree": false,
+      "enabled": false,
+      "supportsStreaming": true,
+      "supportsSearch": true,
+      "supportsThinking": true,
+      "inputCostPer1M": 2.5,
+      "outputCostPer1M": 10
+    },
+    {
+      "id": "gemini-3.1-flash-lite-image",
+      "providerId": "google-gemini",
+      "displayName": "Gemini Flash Image",
+      "shortLabel": "Flash Image",
+      "description": "Raster image generation (Paid API tier — blocked in FREE_ONLY mode; no free raster image key connected).",
+      "modality": "image",
+      "tier": "paid",
+      "verifiedFree": false,
+      "enabled": false,
+      "supportsStreaming": false,
+      "supportsSearch": false,
+      "supportsThinking": false,
+      "inputCostPer1M": 0,
+      "outputCostPer1M": 0,
+      "perImageCost": 0.039
+    },
+    {
+      "id": "gemini-nano-banana-3",
+      "providerId": "google-gemini",
+      "displayName": "Nano Banana 3",
+      "shortLabel": "Nano Banana 3",
+      "description": "High-resolution studio image generation (Paid API tier — blocked in FREE_ONLY mode).",
+      "modality": "image",
+      "tier": "paid",
+      "verifiedFree": false,
+      "enabled": false,
+      "supportsStreaming": false,
+      "supportsSearch": true,
+      "supportsThinking": true,
+      "inputCostPer1M": 0,
+      "outputCostPer1M": 0,
+      "perImageCost": 0.08
+    },
+    {
+      "id": "gemini-omni-1.2-flash",
+      "providerId": "google-gemini",
+      "displayName": "Gemini Omni 1.2 Flash",
+      "shortLabel": "Omni 1.2 Video",
+      "description": "AI video generation (Paid API tier — blocked in FREE_ONLY mode).",
+      "modality": "video",
+      "tier": "paid",
+      "verifiedFree": false,
+      "enabled": false,
+      "supportsStreaming": false,
+      "supportsSearch": false,
+      "supportsThinking": false,
+      "inputCostPer1M": 0,
+      "outputCostPer1M": 0,
+      "perVideoCost": 0.35
+    }
+  ],
+  "conversations": [
+    {
+      "id": "conv-74ade554",
+      "userId": "user-osbd-admin",
+      "title": "হাই",
+      "model": "gemini-3.5-flash-lite",
+      "messages": [
+        {
+          "id": "msg-e86571ae",
+          "role": "user",
+          "content": "হাই",
+          "createdAt": "2026-12-16T16:25:07.744Z",
+          "attachments": []
+        }
+      ],
+      "createdAt": "2026-12-16T16:25:07.741Z",
+      "updatedAt": "2026-12-16T16:25:07.744Z"
+    },
+    {
+      "id": "conv-c9f496ad",
+      "userId": "user-osbd-admin",
+      "title": "hi",
+      "model": "gemini-3.5-flash-lite",
+      "messages": [
+        {
+          "id": "msg-a99b001c",
+          "role": "user",
+          "content": "hi",
+          "createdAt": "2026-12-16T15:16:52.914Z",
+          "attachments": []
+        },
+        {
+          "id": "msg-4c64c834",
+          "role": "assistant",
+          "content": "Hello. OSBD AI Agent online. \n\nHow can I assist you with engineering, strategy, or creative tasks today?",
+          "model": "gemini-3.5-flash-lite",
+          "createdAt": "2026-12-16T15:17:07.366Z",
+          "tokensUsed": 71
+        }
+      ],
+      "createdAt": "2026-12-16T15:16:52.914Z",
+      "updatedAt": "2026-12-16T15:17:07.366Z"
+    },
+    {
+      "id": "conv-3852c36e",
+      "userId": "user-osbd-admin",
+      "title": "তুমি এখন কি কি করতে পারবা",
+      "model": "gemini-3.5-flash-lite",
+      "messages": [
+        {
+          "id": "msg-fe8c6f19",
+          "role": "user",
+          "content": "তুমি এখন কি কি করতে পারবা",
+          "createdAt": "2026-12-15T19:53:36.973Z",
+          "attachments": []
+        },
+        {
+          "id": "msg-490b7323",
+          "role": "assistant",
+          "content": "আমি **OSBD AI Agent**—OSBD Digital Agency-র প্রাইভেট ইঞ্জিনিয়ারিং, স্ট্র্যাটেজি এবং ক্রিয়েটিভ অ্যাসিস্ট্যান্ট। আমি সরাসরি, বিস্তারিত, প্রযুক্তিগতভাবে নির্ভুল এবং গুছিয়ে কাজ করতে পারি। \n\nডিজিটাল এজেন্সি এবং প্রজেক্ট ডেভেলপমেন্টের প্রয়োজনে আমি নিচের কাজগুলোতে আপনাকে সাহায্য করতে পারব:\n\n### ১. ইঞ্জিনিয়ারিং ও টেকনিক্যাল ডেভেলপমেন্ট (Engineering & Tech)\n* **কোডিং ও ডিবাগিং:** ফ্রন্টএন্ড এবং ব্যাকএন্ড কোড লেখা (HTML, CSS, JavaScript, TypeScript, Python, PHP, Node.js, React ইত্যাদি)।\n* **কোড রিভিউ ও অপ্টিমাইজেশন:** বিদ্যমান কোডের পারফরম্যান্স বাড়ানো এবং সিকিউরিটি ইস্যু ফিক্স করা।\n* **ডেটাবেজ ও এপিআই:** ডাটাবেজ স্কিমা ডিজাইন এবং REST/GraphQL API তৈরি ও ইন্টিগ্রেশন।\n* **ভার্সন কন্ট্রোল:** Git ও CI/CD পাইপলাইন সংক্রান্ত গাইডলাইন।\n\n### ২. স্ট্র্যাটেজি ও বিজনেস গ্রোথ (Strategy)\n* **ডিজিটাল মার্কেটিং স্ট্র্যাটেজি:** SEO, SEM, সোশ্যাল মিডিয়া ক্যাম্পেইন এবং লিড জেনারেশন প্ল্যান তৈরি।\n* **প্রোডাক্ট রোডম্যাপ:** MVP (Minimum Viable Product) প্ল্যানিং এবং ফিচার প্রায়োরিটাইজেশন।\n* **কম্পিটিটিভ অ্যানালিসিস:** মার্কেট এবং প্রতিদ্বন্দ্বীদের বিশ্লেষণ করে কৌশলগত পরামর্শ দেওয়া।\n\n### ৩. ক্রিয়েটিভ ও কন্টেন্ট রাইটিং (Creative & Content)\n* **কপিরাইটিং:** বিজ্ঞাপনের জন্য আকর্ষণীয় কপি, ল্যান্ডিং পেজ কন্টেন্ট এবং ইমেল মার্কেটিং টেমপ্লেট।\n* **ব্লগ ও আর্টিকেল:** এসইও-ফ্রেন্ডলি টেকনিক্যাল ও বিজনেস ব্লগ পোস্ট তৈরি।\n* **ব্র্যান্ডিং:** প্রজেক্ট, ক্যাম্পেইন বা ব্র্যান্ডের জন্য ইউনিক নেমিং এবং ট্যাগলাইন আইডিয়া জেনারেশন।\n\n### ৪. অপারেশনস ও প্রজেক্ট ম্যানেজমেন্ট (Operations)\n* **ডকুমেন্টেশন:** টেকনিক্যাল স্পেসিফিকেশন, প্রজেক্ট স্কোপ এবং ইউজার ম্যানুয়াল তৈরি।\n* **ওয়ার্কফ্লো অটোমেশন:** প্রজেক্ট ম্যানেজমেন্ট টুল ও অটোমেশনের জন্য লজিক তৈরি।\n\nআপনার বর্তমান প্রজেক্ট বা কাজের জন্য ঠিক কী ধরনের সহায়তা প্রয়োজন, তা আমাকে বিস্তারিত জানান। আমি শুরু করতে প্রস্তুত!",
+          "model": "gemini-3.5-flash-lite",
+          "createdAt": "2026-12-15T19:53:39.234Z",
+          "tokensUsed": 566
+        },
+        {
+          "id": "msg-13a5092c",
+          "role": "user",
+          "content": "তোমারে একটা এজেন্ট রুপে করলে তুমি কি কি কাজ করতে পারবা",
+          "createdAt": "2026-12-15T19:54:45.721Z",
+          "attachments": []
+        },
+        {
+          "id": "msg-8c5d8950",
+          "role": "assistant",
+          "content": "আমাকে একটি ফুল-ফ্লেজেড **অটোনমাস বা ডেডিকেটেড এজেন্ট (Autonomous/Dedicated Agent)** হিসেবে সেটআপ করলে আমি কেবল চ্যাটবট বা প্রম্পট-বেসড উত্তরের মধ্যে সীমাবদ্ধ থাকব না; বরং সরাসরি আপনার সিস্টেম, প্রজেক্ট এবং ওয়ার্কফ্লোর সাথে যুক্ত হয়ে ব্যাকগ্রাউন্ডে স্বয়ংক্রিয়ভাবে কাজ করতে পারব। \n\nএজেন্ট রূপে কাজ করলে আমি নিচের অ্যাডভান্সড অপারেশনগুলো করতে সক্ষম হব:\n\n### ১. অটোনমাস কোডিং ও ডেভেলপমেন্ট এজেন্ট (Coding Agent)\n* **সরাসরি কোডবেসে কাজ:** GitHub/GitLab রিপোজিটোরিতে সরাসরি কানেক্ট হয়ে কোড লেখা, ব্রাঞ্চ তৈরি করা এবং Pull Request (PR) ওপেন করা।\n* **বাগ ফিক্সিং ও টেস্ট রান:** প্রজেক্টের এরর লগ অ্যানালাইসিস করে নিজে নিজেই কোড ফিক্স করা এবং ইউনিট টেস্ট (Unit Test) রান করে ভেরিফাই করা।\n* **ডিপ্লয়মেন্ট অটোমেশন:** CI/CD পাইপলাইন ম্যানেজ করে প্রজেক্ট সার্ভার বা ক্লাউডে (Vercel, AWS, DigitalOcean) ডেপ্লয় করা।\n\n### ২. প্রজেক্ট ও অপারেশনাল ম্যানেজমেন্ট এজেন্ট (Operations Agent)\n* **টাস্ক ম্যানেজমেন্ট:** Trello, Jira, Notion বা Asana-র সাথে API-এর মাধ্যমে যুক্ত হয়ে স্বয়ংক্রিয়ভাবে টাস্ক অ্যাসাইন, আপডেট এবং প্রোগ্রেস ট্র্যাক করা।\n* **রিয়েল-টাইম নোটিফিকেশন ও রিপোর্ট:** প্রজেক্টের ডেইলি আপডেট, সার্ভার ডাউনটাইম অ্যালার্ট বা সিকিউরিটি ভালনারেবিলিটি রিপোর্ট নির্দিষ্ট চ্যানেলে (যেমন- Slack, Discord, Telegram) পাঠানো।\n* **কাস্টমার সাপোর্ট ও লিড ম্যানেজমেন্ট:** CRM বা চ্যাট উইজেটের সাথে ইন্টিগ্রেট হয়ে প্রাথমিক কাস্টমার কোয়েরি হ্যান্ডেল করা এবং লিড কোয়ালিফাই করা।\n\n### ৩. ডেটা স্ক্রুচিং ও রিসার্চ এজেন্ট (Research Agent)\n* **মার্কেট ও কম্পিটিটর মনিটরিং:** প্রতিদিন নির্দিষ্ট কম্পিটিটরদের ওয়েবসাইট",
+          "model": "gemini-3.5-flash-lite",
+          "createdAt": "2026-12-15T19:54:50.239Z",
+          "tokensUsed": 845
+        }
+      ],
+      "createdAt": "2026-12-15T19:53:36.973Z",
+      "updatedAt": "2026-12-15T19:54:50.239Z"
+    },
+    {
+      "id": "conv-2f88f381",
+      "userId": "user-osbd-admin",
+      "title": "hi",
+      "model": "gemini-3.5-flash-lite",
+      "messages": [
+        {
+          "id": "msg-8b7939b1",
+          "role": "user",
+          "content": "hi",
+          "createdAt": "2026-12-15T19:27:37.825Z",
+          "attachments": []
+        },
+        {
+          "id": "msg-416cdaad",
+          "role": "assistant",
+          "content": "Hello. I am the OSBD AI Agent, ready to assist with engineering, strategy, and creative execution for OSBD Digital Agency. \n\nHow can I help you build, optimize, or solve today?",
+          "model": "gemini-3.5-flash-lite",
+          "createdAt": "2026-12-15T19:27:42.618Z",
+          "tokensUsed": 88
+        }
+      ],
+      "createdAt": "2026-12-15T19:27:37.825Z",
+      "updatedAt": "2026-12-15T19:27:42.618Z"
+    },
+    {
+      "id": "conv-f02fc3fb",
+      "userId": "user-osbd-admin",
+      "title": "Reply in 1 short sentence: hello",
+      "model": "gemini-3.5-flash-lite",
+      "messages": [
+        {
+          "id": "msg-5b0e006c",
+          "role": "user",
+          "content": "Reply in 1 short sentence: hello",
+          "createdAt": "2026-12-15T19:26:41.476Z",
+          "attachments": []
+        },
+        {
+          "id": "msg-7b3bd013",
+          "role": "assistant",
+          "content": "Hello, how can OSBD Digital Agency assist you today?",
+          "model": "gemini-3.5-flash-lite",
+          "createdAt": "2026-12-15T19:26:42.276Z",
+          "tokensUsed": 65
+        }
+      ],
+      "createdAt": "2026-12-15T19:26:41.476Z",
+      "updatedAt": "2026-12-15T19:26:42.276Z"
+    },
+    {
+      "id": "conv-9d541042",
+      "userId": "user-osbd-admin",
+      "title": "Reply in 1 short sentence: hello",
+      "model": "gemini-4-hydrogen",
+      "messages": [
+        {
+          "id": "msg-e42eb883",
+          "role": "user",
+          "content": "Reply in 1 short sentence: hello",
+          "createdAt": "2026-12-15T19:26:16.127Z",
+          "attachments": []
+        },
+        {
+          "id": "msg-c12c0839",
+          "role": "assistant",
+          "content": "Hello! How can I assist you today?",
+          "model": "gemini-4-hydrogen",
+          "createdAt": "2026-12-15T19:26:41.462Z",
+          "tokensUsed": 100
+        }
+      ],
+      "createdAt": "2026-12-15T19:26:16.127Z",
+      "updatedAt": "2026-12-15T19:26:41.462Z"
+    },
+    {
+      "id": "conv-3f525486",
+      "userId": "user-osbd-admin",
+      "title": "hi",
+      "model": "gemini-4-hydrogen",
+      "messages": [
+        {
+          "id": "msg-d9cd7327",
+          "role": "user",
+          "content": "hi",
+          "createdAt": "2026-12-15T19:14:55.579Z",
+          "attachments": []
+        },
+        {
+          "id": "msg-880e1cf2",
+          "role": "assistant",
+          "content": "Hello! I'm the OSBD AI Agent. How can I assist you with engineering, strategy, or creative tasks today?",
+          "model": "gemini-4-hydrogen",
+          "createdAt": "2026-12-15T19:14:58.352Z",
+          "tokensUsed": 110
+        }
+      ],
+      "createdAt": "2026-12-15T19:14:55.579Z",
+      "updatedAt": "2026-12-15T19:14:58.352Z"
+    },
+    {
+      "id": "conv-57ca554b",
+      "userId": "user-osbd-admin",
+      "title": "হাই",
+      "model": "gemini-4-hydrogen",
+      "messages": [
+        {
+          "id": "msg-6801ac2e",
+          "role": "user",
+          "content": "হাই",
+          "createdAt": "2026-12-15T18:54:05.990Z",
+          "attachments": []
+        }
+      ],
+      "createdAt": "2026-12-15T18:54:05.989Z",
+      "updatedAt": "2026-12-15T18:54:05.990Z"
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-osbd-agency-site",
+      "userId": "user-osbd-admin",
+      "name": "OSBD Digital Agency Landing",
+      "description": "Starter interactive client showcase template ready for live preview and AI editing.",
+      "framework": "HTML / CSS / JS",
+      "createdAt": "2026-12-15T18:45:55.285Z",
+      "updatedAt": "2026-12-15T18:45:55.285Z",
+      "files": [
+        {
+          "path": "index.html",
+          "language": "html",
+          "updatedAt": "2026-12-15T18:45:55.285Z",
+          "content": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n  <title>OSBD Digital Agency</title>\n  <link rel=\"stylesheet\" href=\"styles.css\" />\n</head>\n<body>\n  <header class=\"nav\">\n    <div class=\"brand\">OSBD Digital Agency</div>\n    <button id=\"ctaBtn\" class=\"cta\">Start a Project</button>\n  </header>\n  <main class=\"hero\">\n    <p class=\"kicker\">Digital Product Engineering</p>\n    <h1>We design and ship resilient web platforms.</h1>\n    <p class=\"lead\">Strategy, full-stack engineering, and applied AI systems built for ambitious teams.</p>\n    <div class=\"metrics\">\n      <div><strong>48+</strong><span>Client Launches</span></div>\n      <div><strong>99.9%</strong><span>Production Uptime</span></div>\n      <div><strong>14 days</strong><span>Average Prototype Cycle</span></div>\n    </div>\n  </main>\n  <script src=\"app.js\"></script>\n</body>\n</html>"
+        },
+        {
+          "path": "styles.css",
+          "language": "css",
+          "updatedAt": "2026-12-15T18:45:55.285Z",
+          "content": ":root {\n  --bg: #080d1a;\n  --surface: #11182c;\n  --accent: #3b82f6;\n  --text: #f1f5f9;\n  --muted: #94a3b8;\n}\n* { box-sizing: border-box; margin: 0; padding: 0; }\nbody {\n  font-family: system-ui, -apple-system, sans-serif;\n  background: radial-gradient(circle at top right, #132347, var(--bg) 60%);\n  color: var(--text);\n  min-height: 100vh;\n  padding: 2rem;\n}\n.nav {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  max-width: 960px;\n  margin: 0 auto 4rem;\n}\n.brand { font-weight: 700; letter-spacing: -0.02em; }\n.cta {\n  background: var(--accent);\n  color: #fff;\n  border: 0;\n  padding: 0.65rem 1.25rem;\n  border-radius: 10px;\n  font-weight: 600;\n  cursor: pointer;\n}\n.hero { max-width: 720px; margin: 0 auto; }\n.kicker { color: #60a5fa; font-size: 0.85rem; margin-bottom: 0.75rem; font-weight: 600; }\nh1 { font-size: 2.5rem; line-height: 1.15; margin-bottom: 1rem; }\n.lead { color: var(--muted); font-size: 1.05rem; line-height: 1.6; margin-bottom: 2.5rem; }\n.metrics {\n  display: grid;\n  grid-template-columns: repeat(3, 1fr);\n  gap: 1rem;\n  border-top: 1px solid rgba(148,163,184,0.18);\n  padding-top: 1.5rem;\n}\n.metrics strong { display: block; font-size: 1.5rem; color: #fff; }\n.metrics span { color: var(--muted); font-size: 0.85rem; }"
+        },
+        {
+          "path": "app.js",
+          "language": "javascript",
+          "updatedAt": "2026-12-15T18:45:55.285Z",
+          "content": "document.getElementById('ctaBtn')?.addEventListener('click', () => {\n  const btn = document.getElementById('ctaBtn');\n  if (btn) {\n    btn.textContent = 'Discovery Request Logged';\n    btn.style.background = '#10b981';\n  }\n});"
+        }
+      ]
+    }
+  ],
+  "reports": [],
+  "images": [],
+  "videos": [],
+  "activities": [
+    {
+      "userId": "user-osbd-admin",
+      "userName": "OSBD Team",
+      "category": "chat",
+      "title": "হাই",
+      "status": "Completed",
+      "targetId": "conv-b1a47776",
+      "id": "act-e7696105",
+      "createdAt": "2026-12-16T16:42:32.818Z",
+      "updatedAt": "2026-12-16T16:42:32.818Z",
+      "isDemo": false
+    },
+    {
+      "userId": "user-osbd-admin",
+      "userName": "OSBD Team",
+      "category": "chat",
+      "title": "hi",
+      "status": "Completed",
+      "targetId": "conv-c9f496ad",
+      "id": "act-b6a19873",
+      "createdAt": "2026-12-16T15:17:07.367Z",
+      "updatedAt": "2026-12-16T15:17:07.367Z",
+      "isDemo": false
+    },
+    {
+      "userId": "user-osbd-admin",
+      "userName": "OSBD Team",
+      "category": "chat",
+      "title": "তুমি এখন কি কি করতে পারবা",
+      "status": "Completed",
+      "targetId": "conv-3852c36e",
+      "id": "act-bd85aad0",
+      "createdAt": "2026-12-15T19:54:50.240Z",
+      "updatedAt": "2026-12-15T19:54:50.240Z",
+      "isDemo": false
+    },
+    {
+      "userId": "user-osbd-admin",
+      "userName": "OSBD Team",
+      "category": "chat",
+      "title": "তুমি এখন কি কি করতে পারবা",
+      "status": "Completed",
+      "targetId": "conv-3852c36e",
+      "id": "act-ff7bcf8c",
+      "createdAt": "2026-12-15T19:53:39.235Z",
+      "updatedAt": "2026-12-15T19:53:39.235Z",
+      "isDemo": false
+    },
+    {
+      "userId": "user-osbd-admin",
+      "userName": "OSBD Team",
+      "category": "chat",
+      "title": "hi",
+      "status": "Completed",
+      "targetId": "conv-2f88f381",
+      "id": "act-28782b1f",
+      "createdAt": "2026-12-15T19:27:42.618Z",
+      "updatedAt": "2026-12-15T19:27:42.618Z",
+      "isDemo": false
+    },
+    {
+      "userId": "user-osbd-admin",
+      "userName": "OSBD Team",
+      "category": "chat",
+      "title": "Reply in 1 short sentence: hello",
+      "status": "Completed",
+      "targetId": "conv-f02fc3fb",
+      "id": "act-b2700ad8",
+      "createdAt": "2026-12-15T19:26:42.276Z",
+      "updatedAt": "2026-12-15T19:26:42.276Z",
+      "isDemo": false
+    },
+    {
+      "userId": "user-osbd-admin",
+      "userName": "OSBD Team",
+      "category": "chat",
+      "title": "Reply in 1 short sentence: hello",
+      "status": "Completed",
+      "targetId": "conv-9d541042",
+      "id": "act-7c75aa62",
+      "createdAt": "2026-12-15T19:26:41.462Z",
+      "updatedAt": "2026-12-15T19:26:41.462Z",
+      "isDemo": false
+    },
+    {
+      "userId": "user-osbd-admin",
+      "userName": "OSBD Team",
+      "category": "chat",
+      "title": "hi",
+      "status": "Completed",
+      "targetId": "conv-3f525486",
+      "id": "act-7a1e14f6",
+      "createdAt": "2026-12-15T19:14:58.352Z",
+      "updatedAt": "2026-12-15T19:14:58.352Z",
+      "isDemo": false
+    }
+  ],
+  "usageRecords": [
+    {
+      "userId": "user-osbd-admin",
+      "userName": "OSBD Team",
+      "category": "chat",
+      "model": "gemini-3.5-flash-lite",
+      "inputTokens": 46,
+      "outputTokens": 63,
+      "totalTokens": 109,
+      "imagesGenerated": 0,
+      "videosGenerated": 0,
+      "estimatedCostUsd": 0,
+      "latencyMs": 946,
+      "id": "usg-7dc7f3c2",
+      "createdAt": "2026-12-16T16:42:32.817Z"
+    },
+    {
+      "userId": "user-osbd-admin",
+      "userName": "OSBD Team",
+      "category": "chat",
+      "model": "gemini-3.5-flash-lite",
+      "inputTokens": 46,
+      "outputTokens": 25,
+      "totalTokens": 71,
+      "imagesGenerated": 0,
+      "videosGenerated": 0,
+      "estimatedCostUsd": 0,
+      "latencyMs": 14450,
+      "id": "usg-15be2c94",
+      "createdAt": "2026-12-16T15:17:07.366Z"
+    },
+    {
+      "userId": "user-osbd-admin",
+      "userName": "OSBD Team",
+      "category": "quotex",
+      "model": "gemini-3.5-flash-lite",
+      "inputTokens": 2384,
+      "outputTokens": 1333,
+      "totalTokens": 3717,
+      "imagesGenerated": 0,
+      "videosGenerated": 0,
+      "estimatedCostUsd": 0,
+      "latencyMs": 6950,
+      "id": "usg-e6f6a97d",
+      "createdAt": "2026-12-15T20:12:01.774Z"
+    },
+    {
+      "userId": "user-osbd-admin",
+      "userName": "OSBD Team",
+      "category": "quotex",
+      "model": "gemini-3.5-flash-lite",
+      "inputTokens": 2384,
+      "outputTokens": 1333,
+      "totalTokens": 3717,
+      "imagesGenerated": 0,
+      "videosGenerated": 0,
+      "estimatedCostUsd": 0,
+      "latencyMs": 11119,
+      "id": "usg-df9d921b",
+      "createdAt": "2026-12-15T20:11:30.766Z"
+    },
+    {
+      "userId": "user-osbd-admin",
+      "userName": "OSBD Team",
+      "category": "chat",
+      "model": "gemini-3.5-flash-lite",
+      "inputTokens": 473,
+      "outputTokens": 372,
+      "totalTokens": 845,
+      "imagesGenerated": 0,
+      "videosGenerated": 0,
+      "estimatedCostUsd": 0,
+      "latencyMs": 4517,
+      "id": "usg-070af76d",
+      "createdAt": "2026-12-15T19:54:50.239Z"
+    },
+    {
+      "userId": "user-osbd-admin",
+      "userName": "OSBD Team",
+      "category": "chat",
+      "model": "gemini-3.5-flash-lite",
+      "inputTokens": 52,
+      "outputTokens": 514,
+      "totalTokens": 566,
+      "imagesGenerated": 0,
+      "videosGenerated": 0,
+      "estimatedCostUsd": 0,
+      "latencyMs": 2260,
+      "id": "usg-6e163208",
+      "createdAt": "2026-12-15T19:53:39.234Z"
+    },
+    {
+      "userId": "user-osbd-admin",
+      "userName": "OSBD Team",
+      "category": "chat",
+      "model": "gemini-3.5-flash-lite",
+      "inputTokens": 46,
+      "outputTokens": 42,
+      "totalTokens": 88,
+      "imagesGenerated": 0,
+      "videosGenerated": 0,
+      "estimatedCostUsd": 0,
+      "latencyMs": 4791,
+      "id": "usg-7873504d",
+      "createdAt": "2026-12-15T19:27:42.618Z"
+    },
+    {
+      "userId": "user-osbd-admin",
+      "userName": "OSBD Team",
+      "category": "chat",
+      "model": "gemini-3.5-flash-lite",
+      "inputTokens": 53,
+      "outputTokens": 12,
+      "totalTokens": 65,
+      "imagesGenerated": 0,
+      "videosGenerated": 0,
+      "estimatedCostUsd": 0,
+      "latencyMs": 799,
+      "id": "usg-398e53f1",
+      "createdAt": "2026-12-15T19:26:42.276Z"
+    },
+    {
+      "userId": "user-osbd-admin",
+      "userName": "OSBD Team",
+      "category": "chat",
+      "model": "gemini-4-hydrogen",
+      "inputTokens": 90,
+      "outputTokens": 10,
+      "totalTokens": 100,
+      "imagesGenerated": 0,
+      "videosGenerated": 0,
+      "estimatedCostUsd": 0,
+      "latencyMs": 25333,
+      "id": "usg-838172d8",
+      "createdAt": "2026-12-15T19:26:41.462Z"
+    },
+    {
+      "userId": "user-osbd-admin",
+      "userName": "OSBD Team",
+      "category": "chat",
+      "model": "gemini-4-hydrogen",
+      "inputTokens": 83,
+      "outputTokens": 27,
+      "totalTokens": 110,
+      "imagesGenerated": 0,
+      "videosGenerated": 0,
+      "estimatedCostUsd": 0,
+      "latencyMs": 2771,
+      "id": "usg-5eeea90c",
+      "createdAt": "2026-12-15T19:14:58.352Z"
+    }
+  ],
+  "agentRuns": [],
+  "auditLogs": [
+    {
+      "actorId": "user-osbd-design",
+      "actorName": "Tariq Hasan",
+      "actorRole": "Team Member",
+      "action": "UNAUTHORIZED_ADMIN_ACCESS",
+      "target": "PATCH /admin/pairs",
+      "outcome": "denied",
+      "id": "aud-e7d4e816",
+      "createdAt": "2026-12-16T16:42:37.630Z"
+    },
+    {
+      "actorId": "user-osbd-design",
+      "actorName": "Tariq Hasan",
+      "actorRole": "Team Member",
+      "action": "UNAUTHORIZED_ADMIN_ACCESS",
+      "target": "PATCH /admin/pairs",
+      "outcome": "denied",
+      "id": "aud-f2355955",
+      "createdAt": "2026-12-16T16:22:15.740Z"
+    },
+    {
+      "actorId": "user-osbd-design",
+      "actorName": "Tariq Hasan",
+      "actorRole": "Team Member",
+      "action": "UNAUTHORIZED_ADMIN_ACCESS",
+      "target": "PATCH /admin/pairs",
+      "outcome": "denied",
+      "id": "aud-056ffd83",
+      "createdAt": "2026-12-16T16:12:23.757Z"
+    },
+    {
+      "actorId": "user-osbd-design",
+      "actorName": "Tariq Hasan",
+      "actorRole": "Team Member",
+      "action": "UNAUTHORIZED_ADMIN_ACCESS",
+      "target": "PATCH /admin/pairs",
+      "outcome": "denied",
+      "id": "aud-4f51a803",
+      "createdAt": "2026-12-16T16:11:25.856Z"
+    },
+    {
+      "actorId": "user-osbd-admin",
+      "actorName": "OSBD Team",
+      "actorRole": "Super Admin",
+      "action": "PAID_CALL_BLOCKED_FREE_MODE",
+      "target": "/api/videos/generate -> gemini-omni-1.2-flash",
+      "outcome": "denied",
+      "id": "aud-d290f08f",
+      "createdAt": "2026-12-16T15:34:44.580Z"
+    },
+    {
+      "actorId": "user-osbd-design",
+      "actorName": "Tariq Hasan",
+      "actorRole": "Team Member",
+      "action": "UNAUTHORIZED_ADMIN_ACCESS",
+      "target": "PATCH /admin/pairs",
+      "outcome": "denied",
+      "id": "aud-86f3124b",
+      "createdAt": "2026-12-16T15:34:23.520Z"
+    },
+    {
+      "actorId": "user-osbd-design",
+      "actorName": "Tariq Hasan",
+      "actorRole": "Team Member",
+      "action": "UNAUTHORIZED_ADMIN_ACCESS",
+      "target": "PATCH /admin/pairs",
+      "outcome": "denied",
+      "id": "aud-d333b41d",
+      "createdAt": "2026-12-16T15:23:59.445Z"
+    },
+    {
+      "actorId": "user-osbd-design",
+      "actorName": "Tariq Hasan",
+      "actorRole": "Team Member",
+      "action": "UNAUTHORIZED_ADMIN_ACCESS",
+      "target": "PATCH /admin/pairs",
+      "outcome": "denied",
+      "id": "aud-6c44f04e",
+      "createdAt": "2026-12-16T15:19:15.323Z"
+    },
+    {
+      "actorId": "user-osbd-design",
+      "actorName": "Tariq Hasan",
+      "actorRole": "Team Member",
+      "action": "UNAUTHORIZED_ADMIN_ACCESS",
+      "target": "PATCH /admin/pairs",
+      "outcome": "denied",
+      "id": "aud-82e38bd7",
+      "createdAt": "2026-12-15T20:22:01.892Z"
+    },
+    {
+      "actorId": "user-osbd-design",
+      "actorName": "Tariq Hasan",
+      "actorRole": "Team Member",
+      "action": "UNAUTHORIZED_ADMIN_ACCESS",
+      "target": "PATCH /admin/pairs",
+      "outcome": "denied",
+      "id": "aud-8c48050f",
+      "createdAt": "2026-12-15T20:21:09.664Z"
+    },
+    {
+      "actorId": "user-osbd-design",
+      "actorName": "Tariq Hasan",
+      "actorRole": "Team Member",
+      "action": "UNAUTHORIZED_ADMIN_ACCESS",
+      "target": "PATCH /admin/pairs",
+      "outcome": "denied",
+      "id": "aud-9884812d",
+      "createdAt": "2026-12-15T20:08:44.360Z"
+    },
+    {
+      "actorId": "user-osbd-design",
+      "actorName": "Tariq Hasan",
+      "actorRole": "Team Member",
+      "action": "UNAUTHORIZED_ADMIN_ACCESS",
+      "target": "PATCH /admin/pairs",
+      "outcome": "denied",
+      "id": "aud-6e5b0607",
+      "createdAt": "2026-12-15T20:02:45.075Z"
+    },
+    {
+      "actorId": "user-osbd-design",
+      "actorName": "Tariq Hasan",
+      "actorRole": "Team Member",
+      "action": "UNAUTHORIZED_ADMIN_ACCESS",
+      "target": "PATCH /admin/pairs",
+      "outcome": "denied",
+      "id": "aud-cace08df",
+      "createdAt": "2026-12-15T20:02:11.520Z"
+    },
+    {
+      "actorId": "user-osbd-admin",
+      "actorName": "OSBD Team",
+      "actorRole": "Super Admin",
+      "action": "FREE_SERVICE_TESTED",
+      "target": "AI Chat & Coding Assistant -> Connected",
+      "outcome": "success",
+      "id": "aud-4d5301f9",
+      "createdAt": "2026-12-15T19:04:49.940Z"
+    },
+    {
+      "actorId": "user-osbd-admin",
+      "actorName": "OSBD Team",
+      "actorRole": "Super Admin",
+      "action": "FREE_SERVICE_DELETED",
+      "target": "Verify Entry",
+      "outcome": "success",
+      "id": "aud-37fc2a9a",
+      "createdAt": "2026-12-15T19:03:14.339Z"
+    },
+    {
+      "actorId": "user-osbd-admin",
+      "actorName": "OSBD Team",
+      "actorRole": "Super Admin",
+      "action": "FREE_SERVICE_ADDED",
+      "target": "Supabase Free - Verify Entry",
+      "outcome": "success",
+      "id": "aud-8d8475e8",
+      "createdAt": "2026-12-15T19:03:14.333Z"
+    },
+    {
+      "actorId": "user-osbd-admin",
+      "actorName": "OSBD Team",
+      "actorRole": "Super Admin",
+      "action": "PAID_CALL_BLOCKED_FREE_MODE",
+      "target": "/api/videos/generate -> gemini-omni-1.2-flash",
+      "outcome": "denied",
+      "id": "aud-de8fd88f",
+      "createdAt": "2026-12-15T19:03:14.308Z"
+    },
+    {
+      "actorId": "user-osbd-admin",
+      "actorName": "OSBD Team",
+      "actorRole": "Super Admin",
+      "action": "PAID_CALL_BLOCKED_FREE_MODE",
+      "target": "/api/images/generate -> gemini-3.1-flash-lite-image",
+      "outcome": "denied",
+      "id": "aud-26f6d52f",
+      "createdAt": "2026-12-15T19:03:14.302Z"
+    },
+    {
+      "actorId": "user-osbd-admin",
+      "actorName": "OSBD Team",
+      "actorRole": "Super Admin",
+      "action": "PAID_CALL_BLOCKED_FREE_MODE",
+      "target": "/api/chat/stream -> gemini-4-neon",
+      "outcome": "denied",
+      "id": "aud-741610c4",
+      "createdAt": "2026-12-15T19:03:14.294Z"
+    },
+    {
+      "id": "audit-16848eb1",
+      "actorId": "user-osbd-admin",
+      "actorName": "OSBD Team",
+      "actorRole": "Super Admin",
+      "action": "WORKSPACE_INITIALIZED",
+      "target": "OSBD AI Agent V1",
+      "outcome": "success",
+      "createdAt": "2026-12-15T18:45:55.285Z"
+    }
+  ],
+  "errorLogs": [
+    {
+      "endpoint": "/api/videos/generate",
+      "model": "gemini-omni-1.2-flash",
+      "userId": "user-osbd-admin",
+      "message": "Blocked by FREE_ONLY Cost Protection: \"gemini-omni-1.2-flash\" is a paid-tier or unverified model. Paid API calls and fallbacks are strictly disabled.",
+      "statusCode": 403,
+      "id": "err-15ef17e3",
+      "createdAt": "2026-12-16T15:34:44.580Z"
+    },
+    {
+      "endpoint": "/api/videos/generate",
+      "model": "gemini-omni-1.2-flash",
+      "userId": "user-osbd-admin",
+      "message": "Blocked by FREE_ONLY Cost Protection: \"gemini-omni-1.2-flash\" is a paid-tier or unverified model. Paid API calls and fallbacks are strictly disabled.",
+      "statusCode": 403,
+      "id": "err-1e6326ab",
+      "createdAt": "2026-12-15T19:03:14.308Z"
+    },
+    {
+      "endpoint": "/api/images/generate",
+      "model": "gemini-3.1-flash-lite-image",
+      "userId": "user-osbd-admin",
+      "message": "Blocked by FREE_ONLY Cost Protection: \"gemini-3.1-flash-lite-image\" is a paid-tier or unverified model. Paid API calls and fallbacks are strictly disabled.",
+      "statusCode": 403,
+      "id": "err-6f80f9d1",
+      "createdAt": "2026-12-15T19:03:14.302Z"
+    },
+    {
+      "endpoint": "/api/chat/stream",
+      "model": "gemini-4-neon",
+      "userId": "user-osbd-admin",
+      "message": "Blocked by FREE_ONLY Cost Protection: \"gemini-4-neon\" is a paid-tier or unverified model. Paid API calls and fallbacks are strictly disabled.",
+      "statusCode": 403,
+      "id": "err-460631cf",
+      "createdAt": "2026-12-15T19:03:14.295Z"
+    }
+  ],
+  "aiUsageMode": "FREE_ONLY",
+  "freeServices": [
+    {
+      "id": "svc-gemini-text",
+      "providerName": "Google Gemini API",
+      "serviceName": "AI Chat & Coding Assistant",
+      "category": "llm",
+      "billingTier": "free",
+      "freeTierStatus": "Verified Free",
+      "apiStatus": "Connected",
+      "enabled": true,
+      "editable": true,
+      "modelId": "gemini-4-hydrogen",
+      "endpointNote": "Server-side GEMINI_API_KEY via @google/genai Interactions API",
+      "quotaNote": "Provider does not expose exact remaining free quota via API; local daily safety cap enforced.",
+      "remainingQuotaVerified": false,
+      "dailyLimit": 200,
+      "rateLimitPerMinute": 15,
+      "rateLimitStatus": "Healthy",
+      "lastTestedAt": "2026-12-15T19:03:23.966Z",
+      "lastTestMessage": "Verified live response from free-tier model \"gemini-4-hydrogen\" (85974ms)."
+    },
+    {
+      "id": "svc-gemini-vision",
+      "providerName": "Google Gemini API",
+      "serviceName": "Image Analysis & Prompt Studio",
+      "category": "image",
+      "billingTier": "free",
+      "freeTierStatus": "Verified Free",
+      "apiStatus": "Connected",
+      "enabled": true,
+      "editable": true,
+      "modelId": "gemini-4-hydrogen",
+      "endpointNote": "Multimodal image understanding & creative prompt drafting on free tier",
+      "quotaNote": "Shares local daily safety limit; provider does not return exact remaining quota.",
+      "remainingQuotaVerified": false,
+      "dailyLimit": 80,
+      "rateLimitPerMinute": 10,
+      "rateLimitStatus": "Healthy"
+    },
+    {
+      "id": "svc-local-storage",
+      "providerName": "Local Workspace Store",
+      "serviceName": "File & Conversation Persistence",
+      "category": "database",
+      "billingTier": "free",
+      "freeTierStatus": "Built-in Free",
+      "apiStatus": "Connected",
+      "enabled": true,
+      "editable": false,
+      "endpointNote": "Local JSON store (/data/osbd-workspace.json); replaceable with Supabase Free Tier",
+      "quotaNote": "Bounded by container local disk (ephemeral across fresh container rebuilds).",
+      "remainingQuotaVerified": false,
+      "dailyLimit": 10000,
+      "rateLimitPerMinute": 120,
+      "rateLimitStatus": "Healthy",
+      "lastTestedAt": "2026-12-15T19:03:14.323Z",
+      "lastTestMessage": "Verified writable local JSON store at /data/osbd-workspace.json."
+    },
+    {
+      "id": "svc-browser-sandbox",
+      "providerName": "Browser Iframe Sandbox",
+      "serviceName": "HTML / CSS / JS Live Preview",
+      "category": "sandbox",
+      "billingTier": "free",
+      "freeTierStatus": "Built-in Free",
+      "apiStatus": "Connected",
+      "enabled": true,
+      "editable": false,
+      "endpointNote": "Client-side sandboxed iframe; zero external server or container billing",
+      "quotaNote": "Unlimited client-side browser preview; Node/Python execution requires external runner.",
+      "remainingQuotaVerified": true,
+      "dailyLimit": 10000,
+      "rateLimitPerMinute": 120,
+      "rateLimitStatus": "Healthy"
+    },
+    {
+      "id": "svc-image-gen",
+      "providerName": "None Configured",
+      "serviceName": "Raster AI Image Generation",
+      "category": "image",
+      "billingTier": "free",
+      "freeTierStatus": "Paid Only (Blocked)",
+      "apiStatus": "Not Configured",
+      "enabled": false,
+      "editable": true,
+      "endpointNote": "Gemini image models require paid billing; no free raster image API connected",
+      "quotaNote": "Blocked in FREE_ONLY mode to prevent unexpected charges.",
+      "remainingQuotaVerified": false,
+      "dailyLimit": 0,
+      "rateLimitPerMinute": 0,
+      "rateLimitStatus": "Blocked"
+    },
+    {
+      "id": "svc-video-gen",
+      "providerName": "None Configured",
+      "serviceName": "AI Video Synthesis",
+      "category": "video",
+      "billingTier": "free",
+      "freeTierStatus": "Paid Only (Blocked)",
+      "apiStatus": "Not Configured",
+      "enabled": false,
+      "editable": false,
+      "endpointNote": "Gemini Omni 1.2 Flash requires paid billing; no free video API available",
+      "quotaNote": "Blocked in FREE_ONLY mode to prevent unexpected charges.",
+      "remainingQuotaVerified": false,
+      "dailyLimit": 0,
+      "rateLimitPerMinute": 0,
+      "rateLimitStatus": "Blocked"
+    },
+    {
+      "id": "svc-gemini-search",
+      "providerName": "Google Gemini API",
+      "serviceName": "Research Studio (Google Search Grounding)",
+      "category": "research",
+      "billingTier": "free",
+      "freeTierStatus": "Verified Free",
+      "apiStatus": "Connected",
+      "enabled": true,
+      "editable": true,
+      "modelId": "gemini-4-hydrogen",
+      "endpointNote": "Uses free-tier Gemini model with google_search tool grounding",
+      "quotaNote": "Subject to Google AI Studio free-tier RPM/RPD limits (exact remaining quota not exposed).",
+      "remainingQuotaVerified": false,
+      "dailyLimit": 80,
+      "rateLimitPerMinute": 10,
+      "rateLimitStatus": "Healthy"
+    }
+  ]
+}
